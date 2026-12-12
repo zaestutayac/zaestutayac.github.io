@@ -1,2 +1,1 @@
-# Cambia pub-0000000000000000 por tu ID de editor de AdMob (AdMob > Configuracion > Informacion de la cuenta)
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-8937816104298737, DIRECT, f08c47fec0942fa0
